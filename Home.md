@@ -1,4 +1,5 @@
-1. > Welcome to the smart-home wiki!
+<div lang=”he” dir=”rtl”>
+1.> Welcome to the smart-home wiki!
 
 1. > **Smart-Home!**
 
