@@ -1,4 +1,6 @@
 <div lang=”he” dir=”rtl”>
+
+
 1.> Welcome to the smart-home wiki!
 
 1. > **Smart-Home!**
@@ -121,6 +123,5 @@ https://play.google.com/store/apps/details?id=com.marmalade.monopoly&hl=en_US&pl
 
 הרכיבים שהכי מייחדים את המשחק שלנו הם -  התהליכים, בעיקר תהליך ההתחלה והליבה, המשאבים והעימותים 
 
+1. ,</div>
 
-
-1. > </div>
