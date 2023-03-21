@@ -8,10 +8,6 @@ build your smart home by smart decision.
 
 Our main goal is to make possiable for teenagers Learning to manage financially in a fun way. in the game they will experince with financiall decisions,new financiall concepts and by that will acquire tools for correct financial conduct
 
-Our game platform  is for computers 
-1. Players:
-
-The game is for 2-4 participate, the game is competitive.  
 
 
 
